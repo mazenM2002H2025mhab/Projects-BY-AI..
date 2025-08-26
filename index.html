@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="refresh" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Creame</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+<!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#">Nature<span>Creams</span></a>
+      <nav class="menu">
+        <a href="#features">مميزات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#contact">تواصل</a>
+        <button class="btn btn-ghost" id="open-form">جرّب الآن</button>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>منتجات طبيعية للعناية ببشرتك</h1>
+        <p>منتجات عضوية 100% — رعاية يومية لطيفة لبشرتك. جرب الآن واحصل على خصم للطلب الأول.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#pricing">اطلب الآن</a>
+          <button class="btn" id="open-form-2">اطلب عينة مجانية</button>
+        </div>
+        <ul class="trust">
+          <li>شحن مجاني فوق 500 جنيه</li>
+          <li>إرجاع خلال 14 يوم</li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <!-- image placeholder -->
+        <div class="img-placeholder">الصورة هنا</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2>ليه تختارنا؟</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>مكونات طبيعية</h3>
+          <p>مستخلصات نباتية ومكونات آمنة للبشرة.</p>
+        </div>
+        <div class="card">
+          <h3>مختبر ومجرب</h3>
+          <p>منتجاتنا اختبارتها مختبرات مستقلة.</p>
+        </div>
+        <div class="card">
+          <h3>دعم فني</h3>
+          <p>فريق الدعم موجود للرد في أي وقت.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2>الباقات</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>بداية</h3>
+          <p class="price">99<span>جنيه</span></p>
+          <ul>
+            <li>زيت طبيعي 50 مل</li>
+            <li>توصيل عادي</li>
+          </ul>
+          <button class="btn btn-primary">اشتري الآن</button>
+        </div>
+        <div class="price-card featured">
+          <h3>الأكثر مبيعاً</h3>
+          <p class="price">199<span>جنيه</span></p>
+          <ul>
+            <li>طقم العناية الكامل</li>
+            <li>توصيل مجاني</li>
+          </ul>
+          <button class="btn btn-primary">اشتري الآن</button>
+        </div>
+        <div class="price-card">
+          <h3>برو</h3>
+          <p class="price">299<span>جنيه</span></p>
+          <ul>
+            <li>اشتراك شهري</li>
+            <li>هدايا خاصة</li>
+          </ul>
+          <button class="btn btn-primary">اشتري الآن</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FORM -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <h2>تواصل معنا</h2>
+        <p>لو عندك سؤال أو حابب تطلب عينة — سيب بياناتك واحنا هنبعتلك.</p>
+        <ul>
+          <li>📞 0123-456-789</li>
+          <li>✉️ info@naturecreams.example</li>
+        </ul>
+      </div>
+
+      <form id="leadForm" class="contact-form" novalidate>
+        <h3>اطلب عينة / تواصل</h3>
+        <div class="form-row">
+          <label for="name">الاسم</label>
+          <input type="text" id="name" name="name" placeholder="اسمك" required />
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="form-row">
+          <label for="email">الإيميل</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+          <small class="error" id="emailError"></small>
+        </div>
+        <div class="form-row">
+          <label for="phone">رقم التليفون</label>
+          <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" />
+          <small class="error" id="phoneError"></small>
+        </div>
+        <div class="form-row">
+          <label for="message">رسالة (اختياري)</label>
+          <textarea id="message" name="message" rows="4" placeholder="ايه اللي محتاجه؟"></textarea>
+        </div>
+        <div class="form-row actions">
+          <button type="submit" class="btn btn-primary">ابعث</button>
+          <button type="button" class="btn btn-ghost" id="resetBtn">إعادة</button>
+        </div>
+        <p class="form-success" id="formSuccess" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> NatureCreams — كل الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
